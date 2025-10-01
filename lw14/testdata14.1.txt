@@ -1,0 +1,4 @@
+INPUT: 321
+OUTPUT: 123
+INPUT: abc
+OUTPUT: cba

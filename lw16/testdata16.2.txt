@@ -1,0 +1,8 @@
+INPUT: The British are coming by land!
+OUTPUT: One by land
+
+INPUT: They are approaching by sea
+OUTPUT: Two by sea
+
+INPUT: No signal tonight
+OUTPUT: Nothing found

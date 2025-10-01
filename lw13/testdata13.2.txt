@@ -1,0 +1,9 @@
+INPUT:  ABD
+	ABC
+OUTPUT: Первая строка больше
+INPUT:  ABC
+	ABD
+OUTPUT: Первая строка меньше
+INPUT:  ABC
+	ABC
+OUTPUT: Строки равны

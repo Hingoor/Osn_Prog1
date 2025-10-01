@@ -1,0 +1,11 @@
+INPUT:  APRJUL 
+OUTPUT: Apr предшествует Jul 
+ 
+INPUT:  AprJul 
+OUTPUT: Входные данные записаны неверно 
+
+INPUT:  JULAPR 
+OUTPUT: Jul следует за Apr 
+ 
+INPUT:  DECDEC 
+OUTPUT: Оба месяца DEC 

@@ -1,0 +1,9 @@
+INPUT: qwe
+OUTPUT:
+qwe
+Выход:qwe
+
+INPUT: 123
+OUTPUT:
+123
+Выход:123

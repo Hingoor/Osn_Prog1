@@ -1,0 +1,27 @@
+INPUT:
+Ivanov
+5 4 5 4
+Petrov
+3 4 3 5
+Sidorov
+5 5 4 5
+Kuznetsov
+4 3 4 4
+
+OUTPUT:
+Student averages:
+Ivanov
+5 4 5 4
+Ivanov: 5
+Petrov
+3 4 3 5
+Petrov: 4
+Sidorov
+5 5 4 5
+Sidorov: 5
+Kuznetsov
+4 3 4 4
+Kuznetsov: 4
+
+Class average:
+4.1

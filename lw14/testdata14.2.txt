@@ -1,0 +1,4 @@
+INPUT: 321
+OUTPUT: 321
+INPUT: abc
+OUTPUT: abc

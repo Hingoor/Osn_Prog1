@@ -1,0 +1,8 @@
+INPUT:  123x
+OUTPUT: 6
+
+INPUT:  97q
+OUTPUT: 16
+
+INPUT:  abcd
+OUTPUT: 0
